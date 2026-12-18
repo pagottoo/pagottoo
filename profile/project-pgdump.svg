@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 196" width="430" height="196" role="img"><title>pgdump-k8s-cronjob: Kubernetes CronJob that runs pg_dump and uploads the backup to AWS S3.</title><defs><radialGradient id="gl" cx="1" cy="0" r=".9"><stop offset="0" stop-color="#f2b84b" stop-opacity=".14"/><stop offset="1" stop-color="#f2b84b" stop-opacity="0"/></radialGradient></defs>
+<rect x=".5" y=".5" width="429" height="195" rx="12" fill="#111722" stroke="#222b3a"/>
+<rect width="430" height="196" rx="12" fill="url(#gl)"/>
+<text x="24" y="36" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#f2b84b" text-anchor="start" letter-spacing="2.2">KUBERNETES · BACKUP</text>
+<text x="406" y="37" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="400" fill="#7f8a9c" text-anchor="end" letter-spacing="0">↗</text>
+<text x="24" y="68" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="800" fill="#e6e9ef" text-anchor="start" letter-spacing="0">pgdump-k8s-cronjob</text>
+<text x="24" y="96" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="400" fill="#b4bccb" text-anchor="start" letter-spacing="0">Kubernetes CronJob that runs pg_dump and uploads</text><text x="24" y="117" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="400" fill="#b4bccb" text-anchor="start" letter-spacing="0">the backup to AWS S3.</text>
+<rect x="24.5" y="158.5" width="58.0" height="22" rx="11" fill="#f2b84b" fill-opacity=".12" stroke="#f2b84b" stroke-opacity=".45"/>
+<text x="53.5" y="173.5" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11" font-weight="600" fill="#f2b84b" text-anchor="middle" letter-spacing="0">Shell</text></svg>
