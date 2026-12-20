@@ -117,7 +117,7 @@ if __name__ == "__main__":
     project("skopos", "TALOS LINUX · WEB CONSOLE", "Skopos",
             "A web console for Talos Linux: the whole fleet in one place, with versions, health, services, logs and etcd.",
             "Go", BLUE)
-    project("passos", "MLOPS · END TO END", "passos-magicos",
+    project("mlops", "MLOPS · END TO END", "mlops-platform",
             "End-to-end MLOps on Kubernetes: MLflow registry, FastAPI serving, drift monitoring and automatic retraining via Argo CD.",
             "Python", GREEN)
     project("flight-api", "ADS-B · HOME ASSISTANT", "adsb-flight-api",
