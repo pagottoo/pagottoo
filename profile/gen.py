@@ -74,7 +74,7 @@ def about():
            "reliable. I write mostly Go, with Java and Python where they fit.")
     rows = [("NOW", BLUE, "Kubernetes platform engineering and SRE leadership"),
             ("HOMELAB", AMBER, "Talos Linux cluster on Proxmox, managed with GitOps"),
-            ("LEARNING", GREEN, "Machine learning engineering, MLOps and vLLM · Rust"),
+            ("LEARNING", GREEN, "MBA in Machine Learning Engineering at FIAP · MLOps, vLLM · Rust"),
             ("OFF-HOURS", MUTED, "IoT with ESP32 and MQTT · aviation and ADS-B tracking")]
     lines = textwrap.wrap(bio, 86)
     body = f'<rect x=".5" y=".5" width="879" height="{{h}}" rx="12" fill="{CARD}" stroke="{LINE}"/>'

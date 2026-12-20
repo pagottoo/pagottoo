@@ -12,7 +12,7 @@
 <img src="profile/title-about.svg" width="880" alt="01 / About" />
 
 <p align="center">
-  <img src="profile/about.svg" width="880" alt="Site Reliability Engineer and Kubernetes specialist. I design, build and operate the platforms other teams ship on, and lead the SRE practice that keeps them reliable. Homelab: Talos Linux on Proxmox. Learning: machine learning engineering, MLOps, vLLM and Rust. Off-hours: IoT and aviation." />
+  <img src="profile/about.svg" width="880" alt="Site Reliability Engineer and Kubernetes specialist. I design, build and operate the platforms other teams ship on, and lead the SRE practice that keeps them reliable. Homelab: Talos Linux on Proxmox. Learning: MBA in Machine Learning Engineering at FIAP, MLOps, vLLM and Rust. Off-hours: IoT and aviation." />
 </p>
 
 <img src="profile/title-projects.svg" width="880" alt="02 / Projects" />
