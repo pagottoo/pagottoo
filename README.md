@@ -19,7 +19,9 @@
 
 <p align="center">
   <a href="https://github.com/pagottoo/skopos"><img src="profile/project-skopos.svg" width="49%" alt="Skopos: a web console for Talos Linux" /></a>
+  <a href="https://github.com/pagottoo/mle-fiap-fase5-passos-magicos"><img src="profile/project-passos.svg" width="49%" alt="passos-magicos: end-to-end MLOps on Kubernetes with MLflow, FastAPI, drift monitoring and automatic retraining" /></a>
   <a href="https://github.com/pagottoo/adsb-flight-api"><img src="profile/project-flight-api.svg" width="49%" alt="adsb-flight-api: which plane is overhead right now, from local ADS-B data" /></a>
+  <a href="https://github.com/pagottoo/mle-fiap-fase1-sub"><img src="profile/project-best-sellers.svg" width="49%" alt="amazon-best-sellers: FastAPI service for Amazon best-selling books with a Streamlit dashboard" /></a>
   <a href="https://github.com/pagottoo/mle-fiap-fase4-stock-prediction"><img src="profile/project-stock.svg" width="49%" alt="stock-prediction: stock price forecasting with Keras and TensorFlow" /></a>
   <a href="https://github.com/pagottoo/mle-fiap-fase3-diabetes-prediction"><img src="profile/project-diabetes.svg" width="49%" alt="diabetes-prediction: ML pipeline with XGBoost, Postgres and Streamlit" /></a>
   <a href="https://github.com/pagottoo/cloudflare-dns-updater"><img src="profile/project-dns.svg" width="49%" alt="cloudflare-dns-updater: keeps Cloudflare DNS records pointed at a changing IP" /></a>

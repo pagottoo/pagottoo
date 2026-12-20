@@ -117,9 +117,15 @@ if __name__ == "__main__":
     project("skopos", "TALOS LINUX · WEB CONSOLE", "Skopos",
             "A web console for Talos Linux: the whole fleet in one place, with versions, health, services, logs and etcd.",
             "Go", BLUE)
+    project("passos", "MLOPS · END TO END", "passos-magicos",
+            "End-to-end MLOps on Kubernetes: MLflow registry, FastAPI serving, drift monitoring and automatic retraining via Argo CD.",
+            "Python", GREEN)
     project("flight-api", "ADS-B · HOME ASSISTANT", "adsb-flight-api",
             "Answers \"which plane is overhead right now\" from local ADS-B data, wired into Home Assistant for voice.",
             "Go", AMBER)
+    project("best-sellers", "DATA API · DASHBOARD", "amazon-best-sellers",
+            "FastAPI service that collects Amazon's best-selling books, with a Streamlit analytics dashboard, deployed on Kubernetes.",
+            "Python", GREEN)
     project("stock", "MACHINE LEARNING · API", "stock-prediction",
             "Stock price forecasting with Keras and TensorFlow, served through FastAPI and Docker.",
             "Python", GREEN)
